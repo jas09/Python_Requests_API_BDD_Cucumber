@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"aac48fb502d1b8d027ef42a3390681c6","name":"Verify if Books are added and deleted using Library API","statistic":{"failed":0,"broken":0,"skipped":0,"passed":4,"unknown":0,"total":4}},{"uid":"5ab7e47c812b6a0d8a3264f7b3dba9ad","name":"Jira API validation","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}

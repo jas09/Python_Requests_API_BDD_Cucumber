@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Validation Errors",
+    "matchedStatuses": ["failed"],
+    "traceRegex": ".*AssertionError.*"
+  },
+  {
+    "name": "API Issues",
+    "matchedStatuses": ["broken"],
+    "messageRegex": ".*500.*"
+  }
+]
